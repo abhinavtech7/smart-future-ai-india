@@ -1,0 +1,21 @@
+{
+	"dbConnectionString": "postgres://postgres@localhost:53970/postgres",
+	"geolocation": {
+		"data": {
+			"city": "Patna",
+			"country": {
+				"code": "IN",
+				"name": "India"
+			},
+			"subdivision": {
+				"code": "BR",
+				"name": "Bihar"
+			},
+			"timezone": "Asia/Kolkata",
+			"latitude": 25.5943,
+			"longitude": 85.1352,
+			"postalCode": "800001"
+		},
+		"timestamp": 1797747276209
+	}
+}
